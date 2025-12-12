@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Header e Navegação */
+header {
+  background: linear-gradient(135deg, #D4A5A5, #C8A8A8);
+  color: white;
+  padding: 1rem 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.logo h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+}
+
+.nav-links a:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateY(-2px);
+}
+
+/* Main Content */
+main {
+  margin-top: 80px;
+}
+
+/* Section Sobre */
+.sobre {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F5F5F5, #F0F0F0);
+  padding: 4rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sobre-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 50%;
+  gap: 4rem;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.container-sobre {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.container-sobre h1 {
+  font-size: 3rem;
+  color: #8B7D8B;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-weight: bold;
+}
+
+.container-sobre p {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #B89595, #A88080);
+  color: #FFFFFF;
+  border: none;
+  padding: 1rem 1.5rem;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(139, 125, 139, 0.3);
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(139, 125, 139, 0.4);
+}
+
+.sobre img {
+  width: 90%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  display: flex;
+  justify-self: center;
+ 
+}
+
+.sobre img:hover {
+  transform: scale(1.05);
+}
+
+/* Section Promoções */
+.promocoes {
+  padding: 4rem 1rem;
+  background: linear-gradient(135deg, #F8F8F8, #F5F5F5);
+  text-align: center;
+}
+
+.promocoes h2 {
+  font-size: 2.8rem;
+  color: #6B5D6B;
+  margin-bottom: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.promo-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  padding: 1.5rem;
+}
+
+.promo-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.promo-card img {
+  width: 70%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.promo-card h3 {
+  color: #8B7D8B;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.preco {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #8B7D8B;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #8B7D8B, #6B5D6B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-agendar {
+  background: linear-gradient(135deg, #B89595, #A88080);
+  color: #FFFFFF;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  width: 100%;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.btn-agendar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 125, 139, 0.3);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #8B7D8B, #D4A5A5);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.social-links {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+  transform: translateY(-2px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    background: linear-gradient(135deg, #D4A5A5, #C8A8A8);
+    flex-direction: column;
+    padding: 2rem;
+    border-radius: 0 0 0 20px;
+    box-shadow: -5px 5px 20px rgba(0,0,0,0.1);
+    gap: 1.5rem;
+    min-width: 200px;
+    transition: right 0.3s ease;
+  }
+  
+  .nav-links.active {
+    right: 0;
+  }
+  
+  .sobre-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+    justify-items: center;
+  }
+  
+  .container-sobre h1 {
+    font-size: 2rem;
+  }
+  
+  .container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .promo-card {
+    margin: 0 auto;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+  }
+  
+  .container-sobre p {
+    font-size: 1rem;
+  }
+
+  .container-sobre .btn-whatsapp {
+    align-items: center;
+  }
+    .container-sobre {
+    text-align: left;
+    align-items: left;
+  }
+  
+  .promocoes h2 {
+    font-size: 1.8rem;
+  }
+  
+  .btn-whatsapp, .btn-agendar {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+
+
+}
+
+/* Animações */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sobre-content, .promo-card {
+  animation: fadeInUp 1s ease-out;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}

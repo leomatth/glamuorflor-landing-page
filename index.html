@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glamuor Flor - Salão de Beleza</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <h2>Glamuor Flor</h2>
+        </div>
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a href="#sobre">Sobre</a>
+          <a href="#promocoes">Promoções</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="sobre" class="sobre">
+        <div class="sobre-content">
+          <div class="container-sobre">
+            <h1>Transforme Sua Beleza com Elegância e Sofisticação</h1>
+            <p>No Glamuor Flor, você encontra o equilíbrio perfeito entre técnica avançada e cuidado pessoal. Nossa equipe especializada está pronta para realçar sua beleza natural com tratamentos exclusivos e produtos de alta qualidade.</p>
+          </div>
+          <button class="btn-whatsapp" onclick="abrirWhatsApp()">Agendar Horário</button>
+          <img class="imagem" src="assets/cabelereira.jpg" alt="Cabeleireira profissional do Glamuor Flor" />
+        </div>
+      </section>
+      <section id="promocoes" class="promocoes">
+        <h2>Nossas Promoções Exclusivas</h2>
+        <div class="container">
+          <div class="promo-card">
+            <img class="img2" src="assets/promocao/corte_feminino_icon.png" alt="Corte Feminino" />
+            <h3>Corte Feminino</h3>
+            <p class="preco">R$ 89,90</p>
+            <button class="btn-agendar" onclick="abrirWhatsAppServico('Corte Feminino')">Agendar</button>
+          </div>
+          <div class="promo-card">
+            <img class="img2" src="assets/promocao/coloracao_completa_icon.png" alt="Coloração" />
+            <h3>Coloração Completa</h3>
+            <p class="preco">R$ 150,00</p>
+            <button class="btn-agendar" onclick="abrirWhatsAppServico('Coloração Completa')">Agendar</button>
+          </div>
+          <div class="promo-card">
+            <img class="img2" src="assets/promocao/progressiva_icon.png" alt="Progressiva" />
+            <h3>Progressiva</h3>
+            <p class="preco">R$ 120,00</p>
+            <button class="btn-agendar" onclick="abrirWhatsAppServico('Progressiva')">Agendar</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 Glamuor Flor - Todos os direitos reservados</p>
+      <div class="social-links">
+        <a href="#">
+          <img src="assets/instagram-svgrepo-com.svg" alt="Instagram" 
+          width="30" height="30" style="filter: brightness(0) invert(1) 
+          brightness(1.2);" />
+          Instagram
+        </a>
+        <a href="#">
+          <img src="assets/facebook-rounded-border-svgrepo-com.svg" 
+          alt="Facebook" width="20" height="20" style="filter: brightness(0) 
+          invert(1) brightness(1.2);" />
+          Facebook
+        </a>
+      </div>
+    </footer>
+    <script src="script/main.js"></script>
+  </body>
+</html>
